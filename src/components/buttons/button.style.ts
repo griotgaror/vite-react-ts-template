@@ -9,13 +9,13 @@ export const _Button = styled('button')`
         min-width: 120px;
         height: max-content;
         border-radius: ${theme.layout.borderRad};
-        background: ${theme.colorMode.detailColor2};
+        background: ${theme.detailColor2};
         padding: var(--btn-space) 1.2rem;
 
         &.icon-btn {
             min-width: max-content;
             padding: var(--btn-space);
-            background: ${theme.colorMode.secondaryColor};
+            background: ${theme.secondaryColor};
             backdrop-filter: none;
 
             &:hover {
@@ -23,7 +23,7 @@ export const _Button = styled('button')`
             }
 
             &:hover .icon {
-                --iconColor: ${theme.colorMode.detailColor2};
+                --iconColor: ${theme.detailColor2};
                 scale: 1.1;
             }
         }

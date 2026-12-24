@@ -27,7 +27,7 @@ export default function Loader({ loader, size = 60, width = 100 }: LoaderProps) 
             loading={true}
             size={size}
             width={width}
-            color={theme.colorMode.detailColor2}
+            color={theme.detailColor2}
             aria-label='loading spinner'
         />
     );

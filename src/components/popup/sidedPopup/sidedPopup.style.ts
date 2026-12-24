@@ -22,7 +22,7 @@ export const _SidedPopup = styled(motion.aside).attrs({
         },
     },
 })`
-    background: ${({ theme }) => theme.colorMode.secondaryColor}a5;
+    background: ${({ theme }) => theme.secondaryColor}a5;
     position: fixed;
     z-index: 10;
     backdrop-filter: blur(5px);

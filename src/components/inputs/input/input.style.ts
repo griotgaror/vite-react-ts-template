@@ -2,7 +2,7 @@ import styled, { css } from 'styled-components';
 
 export const _Input = styled('input')`
     ${({ theme }) => css`
-        background: ${theme.colorMode.secondaryColor};
+        background: ${theme.secondaryColor};
         border-radius: ${theme.layout.borderRad};
         border: 1.2px solid transparent;
         display: grid;
@@ -11,7 +11,7 @@ export const _Input = styled('input')`
         filter: brightness(1.3);
 
         &:focus {
-            border: 1.2px solid ${theme.colorMode.detailColor2};
+            border: 1.2px solid ${theme.detailColor2};
         }
     `}
 `;

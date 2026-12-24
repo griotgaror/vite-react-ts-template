@@ -2,7 +2,7 @@ import styled, { css } from 'styled-components';
 
 export const _Searchbar = styled('div')`
     ${({ theme }) => css`
-        background: ${theme.colorMode.secondaryColor};
+        background: ${theme.secondaryColor};
         border-radius: ${theme.layout.borderRad};
         border: 1.2px solid transparent;
         display: grid;
@@ -15,7 +15,7 @@ export const _Searchbar = styled('div')`
         filter: brightness(1.3);
 
         &:focus-within {
-            border: 1.2px solid ${theme.colorMode.detailColor1};
+            border: 1.2px solid ${theme.detailColor1};
         }
     `}
 `;

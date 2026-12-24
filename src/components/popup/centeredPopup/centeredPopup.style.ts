@@ -14,7 +14,7 @@ export const _CenteredPopup = styled(motion.div).attrs({
     },
 })`
     ${({ theme }) => css`
-        background: ${theme.colorMode.secondaryColor};
+        background: ${theme.secondaryColor};
         border-radius: 10px;
         display: grid;
         grid-template-rows: max-content 1fr;

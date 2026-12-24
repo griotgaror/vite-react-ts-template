@@ -7,12 +7,12 @@ import { ContextProviderProps } from '@/types/global.types';
 import useUpdateStates from '@/hooks/useUpdateStates';
 import { GlobalStyle } from '@/styles/globalStyle';
 import { generateStyleConfig } from '@/styles/styleConfig';
-import { ThemesVariants } from '@/styles/themes';
+import { Theme } from '@/styles/themes';
 import { User } from '@/types/user.types';
 
 export interface AppDataStates {
     userData: User | null;
-    theme: ThemesVariants | null;
+    theme: Theme | null;
 }
 
 export const initalValues: AppDataStates = {

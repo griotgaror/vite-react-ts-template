@@ -1,10 +1,9 @@
 import 'styled-components';
 import { DefaultTheme } from 'styled-components';
-import { ColorModeData, colorModes, defaultColorMode, ThemesVariants } from './themes';
+import { defaultTheme, Theme, ThemeData, themes } from './themes';
 
 declare module 'styled-components' {
-    export interface DefaultTheme {
-        colorMode: ColorModeData;
+    export interface DefaultTheme extends ThemeData {
         layout: {
             borderRad: string;
             btnSpace: string;
@@ -18,9 +17,14 @@ declare module 'styled-components' {
     }
 }
 
-export const generateStyleConfig = function (colorMode: string | null): DefaultTheme {
+export const generateStyleConfig = function (selectedTheme: string | null): DefaultTheme {
+    const themeKey =
+        selectedTheme && Object.prototype.hasOwnProperty.call(themes, selectedTheme)
+            ? (selectedTheme as Theme)
+            : defaultTheme;
+
     return {
-        colorMode: colorModes[(colorMode as ThemesVariants) || defaultColorMode],
+        ...themes[themeKey],
         layout: {
             borderRad: '6px',
             btnSpace: '0.8rem',

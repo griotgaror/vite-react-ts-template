@@ -23,7 +23,7 @@ export const _Overlayer = styled(motion.div).attrs({
         },
     },
 })`
-    background: ${({ theme }) => theme.colorMode.primaryColor}a5;
+    background: ${({ theme }) => theme.primaryColor}a5;
     /* background: rgba(10, 10, 10, 0.5); */
     position: absolute;
     height: 100%;

@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 
 export const _PopupHeading = styled('div')`
-    background: ${({ theme }) => theme.colorMode.secondaryColor};
+    background: ${({ theme }) => theme.secondaryColor};
     filter: brightness(1.3);
     display: flex;
     justify-content: space-between;

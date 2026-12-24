@@ -9,7 +9,7 @@ import generateGlobals from './app.config';
 import devConfig from './vite.dev.config';
 import prodConfig from './vite.prod.config';
 
-import { colorModes, defaultColorMode } from './src/styles/themes';
+import { htmlInjectStyle } from './src/styles/themes';
 
 export default defineConfig(({ command }) => {
     const isProd = command === 'build';
@@ -32,12 +32,7 @@ export default defineConfig(({ command }) => {
                     inject: {
                         data: {
                             title: globals.title,
-                            injectStyle: `
-                            <style>
-                                html {
-                                    background-color: ${colorModes[defaultColorMode].primaryColor} !important;
-                                }
-                            </style>`,
+                            injectStyle: htmlInjectStyle,
                         },
                     },
                 }),
